@@ -1,0 +1,14 @@
+started on http://127.0.0.1:5187 (pid 3959343)
+PASS empty app has no months
+{'added': 91, 'skipped_already_imported': 0}
+PASS first import added 91 rows
+PASS re-import added 0 (no doubles)
+{"income":4280.0,"month":"2026-11","over_budget":{"shopping":175.9},"spending":{"eating out":62.67,"groceries":202.15,"housing":1250.0,"shopping":325.9,"subscriptions":69.99,"transport":130.8,"utilities":230.64},"total_spent":2272.15,"transfers_excluded":3}
+PASS Nov rent counted once (1250), income 4280, Target refund nets shopping to 325.90
+stopped
+started on http://127.0.0.1:5187 (pid 3959411)
+PASS data survives stop/restart
+ANSWER: Most of your money went on shopping, which is over budget by 175.9.
+PASS AI saw only the aggregate summary (no merchants, accounts or dates)
+stopped
+E2E OK

@@ -1,0 +1,5 @@
+$ rm -f data/money.db && SKIP_AI=1 PY=/workspace/nextwork-portfolio/.venv/bin/python PORT=5189 bash tests/e2e.sh | tail -1 | grep -q 'E2E OK' && grep -q 'PASS AI saw only' docs/e2e-run.txt && echo MONEY OK
+
+MONEY OK
+
+[exit code 0]

@@ -1,0 +1,4 @@
+months=2026-09,2026-10,2026-11 errors=0
+Nov rows: Category Spent | eating out 62.67 | groceries 202.15 | housing 1250 | shopping 325.9 (over by 175.9) | subscriptions 69.99 | transport 130.8 | utilities 230.64
+Sep: Income 4280 · Spent 1864.18 · transfers excluded: 3
+UI OK
